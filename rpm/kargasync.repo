@@ -1,0 +1,5 @@
+[kargasync]
+name=KargaSync
+baseurl=https://alannnn-estrada.github.io/KargaSync/rpm
+enabled=1
+gpgcheck=0

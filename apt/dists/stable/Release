@@ -1,0 +1,23 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Tue, 23 Jun 2026 04:42:08 +0000
+Description: KargaSync official apt repository
+Label: KargaSync
+Origin: KargaSync
+MD5Sum:
+ ff45c6c6bec655ebfcf99bc9f7684d1a              175 Release
+ b956497f9e05fc7cc7f3d5f0665a3261              840 main/binary-amd64/Packages
+ 3afb829ac617564983e82b89085d046a              541 main/binary-amd64/Packages.gz
+SHA1:
+ 929c88783f8ed843737db0f817e95845f3d628a5              175 Release
+ fef708a9dfae7fc8c245122d043d8f0e531e74d4              840 main/binary-amd64/Packages
+ 4c8352dddbe80d3e241ff15d53b97fa8ffd1b883              541 main/binary-amd64/Packages.gz
+SHA256:
+ 18b9b65dc95d4a369b77f7ca1abd044eb04230a9d42b602b530a7e56164ae191              175 Release
+ 4e81eb75c49b928094ed563a87c166e904f7094fc17b41a6b89cf4fea156e6c5              840 main/binary-amd64/Packages
+ dd493ed18b4ecec22884a6d33eaaf5272efcedd3038abbcba5d08966059ada0b              541 main/binary-amd64/Packages.gz
+SHA512:
+ 90af3f6764bc6b1ac1b46806cfd81f608d8d755496c8019088c88b7d7808eabb2bf5f43e43020fc5b5719ae4178721475853e8082f50f0b3db165194156cd703              175 Release
+ 665439dd1bf98f5d2961d30aaa4180155f06d0eec5fd202fbb7bddb970af673bd741a1330e6c0378e81c724df95d98de7679c4c898ec518199e83c35e0dfb94e              840 main/binary-amd64/Packages
+ a89169ee8847883897e883bf1dec5f2ef42fe649d1870b2b275afa36d316cdedc2585ca67ce23ea1b9577d36ec50dd65711a95b90d526c4044651a9317b06477              541 main/binary-amd64/Packages.gz
