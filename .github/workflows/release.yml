@@ -191,3 +191,5 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./repo
           keep_files: false
+          # One commit per deploy, so old installers do not pile up in git history.
+          force_orphan: true
